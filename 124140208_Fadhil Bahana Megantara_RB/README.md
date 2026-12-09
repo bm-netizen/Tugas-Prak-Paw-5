@@ -48,10 +48,18 @@ Skrip `main.py` menjalankan 7 skenario: menambah item, katalog, pencarian, pemin
 
 ## Screenshot Output
 
-### Bagian 1–4: menambah item, katalog, pencarian, peminjaman
+### 1. Menambah item
+
+![Menambah item](screenshots/tambah.png)
+
+### 2. Katalog
+
+![Katalog](screenshots/katalog.png)
+
+### Output lengkap — bagian 1–4: menambah item, katalog, pencarian, peminjaman
 
 ![Output bagian 1–4](screenshots/output_bagian_1-4.png)
 
-### Bagian 5–7: polymorphism (denda), encapsulation, abstract class
+### Output lengkap — bagian 5–7: polymorphism (denda), encapsulation, abstract class
 
 ![Output bagian 5–7](screenshots/output_bagian_5-7.png)
